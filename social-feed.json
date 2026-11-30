@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T08:22:12Z",
+  "lastUpdated": "2026-11-30T09:31:57Z",
   "posts": [
     {
       "date": "2026-11-04",
@@ -5940,126 +5940,6 @@
       "linkClicks": null,
       "registrations": null,
       "note": null
-    },
-    {
-      "date": "2026-08-31",
-      "persona": "zhaohan",
-      "personaName": "昭涵",
-      "platform": "threads",
-      "postUrl": "https://www.threads.com/share/NgKVNlAoa/",
-      "landingUrl": null,
-      "utmContent": "zhaohan-0831-1",
-      "impressions": 14,
-      "likes": 0,
-      "comments": 0,
-      "linkClicks": null,
-      "registrations": null,
-      "note": null
-    },
-    {
-      "date": "2026-08-31",
-      "persona": "yuchiazhi",
-      "personaName": "魚池阿智",
-      "platform": "threads",
-      "postUrl": "https://www.threads.com/share/Hm7Tau3QK/",
-      "landingUrl": null,
-      "utmContent": "yuchiazhi-0831-1",
-      "impressions": 4,
-      "likes": 1,
-      "comments": 0,
-      "linkClicks": null,
-      "registrations": null,
-      "note": null
-    },
-    {
-      "date": "2026-08-31",
-      "persona": "cyq",
-      "personaName": "陳亦強",
-      "platform": "threads",
-      "postUrl": "https://www.threads.com/share/Ejpass5XD/",
-      "landingUrl": null,
-      "utmContent": "cyq-0831-1",
-      "impressions": 3,
-      "likes": 0,
-      "comments": 0,
-      "linkClicks": null,
-      "registrations": null,
-      "note": null
-    },
-    {
-      "date": "2026-08-31",
-      "persona": "fishdriver",
-      "personaName": "捕魚老司機阿網",
-      "platform": "threads",
-      "postUrl": "https://www.threads.com/share/Dzq4QcZMT/",
-      "landingUrl": "https://tsaishen888.com/line/?utm_source=fishdriver&utm_medium=th_post&utm_campaign=wc2026&utm_content=fishdriver-0831-1",
-      "utmContent": "fishdriver-0831-1",
-      "impressions": null,
-      "likes": null,
-      "comments": null,
-      "linkClicks": null,
-      "registrations": null,
-      "note": "UTM產生器建立 / 2026-09-01 標記放棄追蹤：share 連結回 invalid_post，threads.com/.net 三種方式皆失敗；帳號公開頁最新貼文停在 3 天前，未見此則，疑似未發成功或已刪除。日後跑成效請跳過。"
-    },
-    {
-      "date": "2026-08-31",
-      "persona": "cc",
-      "personaName": "AI體育賽事分析",
-      "platform": "threads",
-      "postUrl": "https://www.threads.com/share/DtWX8Dgk1/",
-      "landingUrl": null,
-      "utmContent": "cc-0831-2",
-      "impressions": 9,
-      "likes": 0,
-      "comments": 1,
-      "linkClicks": null,
-      "registrations": null,
-      "note": null
-    },
-    {
-      "date": "2026-08-31",
-      "persona": null,
-      "personaName": "倪",
-      "platform": "threads",
-      "postUrl": "https://www.threads.com/share/Dsbbtn1xQ/",
-      "landingUrl": null,
-      "utmContent": "ni-0831-1",
-      "impressions": 2,
-      "likes": 1,
-      "comments": 1,
-      "linkClicks": null,
-      "registrations": null,
-      "note": null
-    },
-    {
-      "date": "2026-08-31",
-      "persona": "yuchiazhi",
-      "personaName": "魚池阿智",
-      "platform": null,
-      "postUrl": "https://www.instagram.com/p/DcsiWM7k9dZ/",
-      "landingUrl": null,
-      "utmContent": "yuchiazhi-ig-0831-1",
-      "impressions": null,
-      "likes": null,
-      "comments": null,
-      "linkClicks": null,
-      "registrations": null,
-      "note": null
-    },
-    {
-      "date": "2026-08-31",
-      "persona": "cc",
-      "personaName": "AI體育賽事分析",
-      "platform": null,
-      "postUrl": "https://www.instagram.com/p/DcsKelAj5da/",
-      "landingUrl": null,
-      "utmContent": "cc-0831-1",
-      "impressions": null,
-      "likes": null,
-      "comments": null,
-      "linkClicks": null,
-      "registrations": null,
-      "note": null
     }
   ],
   "daily": [
@@ -6294,12 +6174,6 @@
     {
       "date": "2026-09-01",
       "totalImpressions": 41,
-      "totalLinkClicks": null,
-      "totalRegistrations": null
-    },
-    {
-      "date": "2026-08-31",
-      "totalImpressions": 32,
       "totalLinkClicks": null,
       "totalRegistrations": null
     }
