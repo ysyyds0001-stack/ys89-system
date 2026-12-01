@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T09:31:57Z",
+  "lastUpdated": "2026-12-01T17:04:26Z",
   "posts": [
     {
       "date": "2026-11-04",
@@ -27,7 +27,7 @@
       "impressions": 77,
       "likes": 0,
       "comments": 0,
-      "linkClicks": 6,
+      "linkClicks": null,
       "registrations": null,
       "note": "UTM產生器建立"
     },
@@ -5835,111 +5835,6 @@
       "linkClicks": null,
       "registrations": null,
       "note": null
-    },
-    {
-      "date": "2026-09-01",
-      "persona": "yuki",
-      "personaName": "Yuki",
-      "platform": "threads",
-      "postUrl": "https://www.threads.com/share/P7-L5G8Uo/",
-      "landingUrl": null,
-      "utmContent": "yuki-0901-1",
-      "impressions": 1,
-      "likes": 0,
-      "comments": 0,
-      "linkClicks": null,
-      "registrations": null,
-      "note": null
-    },
-    {
-      "date": "2026-09-01",
-      "persona": "zhansen",
-      "personaName": "戰術阿森",
-      "platform": "threads",
-      "postUrl": "https://www.threads.com/share/JRUgEuLXs/",
-      "landingUrl": null,
-      "utmContent": "zhansen-0901-1",
-      "impressions": 5,
-      "likes": 0,
-      "comments": 0,
-      "linkClicks": null,
-      "registrations": null,
-      "note": null
-    },
-    {
-      "date": "2026-09-01",
-      "persona": "egameobs",
-      "personaName": "電子遊戲觀測所",
-      "platform": "threads",
-      "postUrl": "https://www.threads.com/share/GgZLIo6SD/",
-      "landingUrl": "https://tsaishen888.com/line/?utm_source=egameobs&utm_medium=th_post&utm_campaign=wc2026&utm_content=egameobs-0901-1",
-      "utmContent": "egameobs-0901-1",
-      "impressions": 11,
-      "likes": 0,
-      "comments": 1,
-      "linkClicks": null,
-      "registrations": null,
-      "note": "UTM產生器建立"
-    },
-    {
-      "date": "2026-09-01",
-      "persona": "hahaqiu",
-      "personaName": "哈哈看球",
-      "platform": "threads",
-      "postUrl": "https://www.threads.com/share/Frf9AlGIl/",
-      "landingUrl": null,
-      "utmContent": "hahaqiu-0901-1",
-      "impressions": 13,
-      "likes": 0,
-      "comments": 0,
-      "linkClicks": null,
-      "registrations": null,
-      "note": null
-    },
-    {
-      "date": "2026-09-01",
-      "persona": "lottnum",
-      "personaName": "獎號通",
-      "platform": "threads",
-      "postUrl": "https://www.threads.com/share/FAApn97Jq/",
-      "landingUrl": "https://lott168.com/line/?utm_source=lottnum&utm_medium=th_post&utm_campaign=wc2026&utm_content=lottnum-0901-1",
-      "utmContent": "lottnum-0901-1",
-      "impressions": 1,
-      "likes": 0,
-      "comments": 1,
-      "linkClicks": null,
-      "registrations": null,
-      "note": "UTM產生器建立"
-    },
-    {
-      "date": "2026-09-01",
-      "persona": "zhansen",
-      "personaName": "戰術阿森",
-      "platform": "threads",
-      "postUrl": "https://www.threads.com/share/E9JJOsWzq/",
-      "landingUrl": null,
-      "utmContent": "zhansen-0901-2",
-      "impressions": 7,
-      "likes": 0,
-      "comments": 1,
-      "linkClicks": null,
-      "registrations": null,
-      "note": null
-    },
-    {
-      "date": "2026-09-01",
-      "persona": null,
-      "personaName": "lan Lin",
-      "platform": "threads",
-      "postUrl": "https://www.threads.com/share/D0ON9fzxk/",
-      "landingUrl": null,
-      "utmContent": "lanlin-0901-1",
-      "impressions": 3,
-      "likes": 0,
-      "comments": 0,
-      "linkClicks": null,
-      "registrations": null,
-      "note": null
     }
   ],
   "daily": [
@@ -5952,7 +5847,7 @@
     {
       "date": "2026-11-02",
       "totalImpressions": 77,
-      "totalLinkClicks": 6,
+      "totalLinkClicks": null,
       "totalRegistrations": null
     },
     {
@@ -6168,12 +6063,6 @@
     {
       "date": "2026-09-02",
       "totalImpressions": 601,
-      "totalLinkClicks": null,
-      "totalRegistrations": null
-    },
-    {
-      "date": "2026-09-01",
-      "totalImpressions": 41,
       "totalLinkClicks": null,
       "totalRegistrations": null
     }
