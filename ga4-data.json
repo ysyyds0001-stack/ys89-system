@@ -3,7 +3,7 @@
     {
       "name": "(direct)",
       "medium": "(none)",
-      "sessions": 286,
+      "sessions": 280,
       "cls": "direct",
       "tag": "直接/未知",
       "tcls": "t-direct"
@@ -11,7 +11,7 @@
     {
       "name": "fifa_worldcups",
       "medium": "referral",
-      "sessions": 17,
+      "sessions": 14,
       "cls": "other",
       "tag": "其他",
       "tcls": "t-direct"
@@ -100,13 +100,13 @@
   "accounts": [
     {
       "name": "(direct)",
-      "s": 286,
+      "s": 280,
       "cta": 0,
       "warn": false
     },
     {
       "name": "fifa_worldcups",
-      "s": 17,
+      "s": 14,
       "cta": 0,
       "warn": false
     },
@@ -174,7 +174,7 @@
   "pages": [
     {
       "t": "運彩算法與試算工具｜串關、讓分、大小盤怎麼算 - ys89.info",
-      "v": 141
+      "v": 135
     },
     {
       "t": "2026 世界盃觀賽入口｜104場完整賽程・台灣時間・開賽提醒",
@@ -190,7 +190,7 @@
     },
     {
       "t": "娛樂城體驗金與優惠條款攻略｜把流水條件算給你看",
-      "v": 26
+      "v": 23
     },
     {
       "t": "免責聲明｜計算結果僅供參考、規則以官方公告為準 - 運彩算法",
@@ -204,7 +204,7 @@
   "contents": [
     {
       "content": "footer_network",
-      "sessions": 29,
+      "sessions": 26,
       "cta": 0
     },
     {
@@ -216,46 +216,46 @@
   "contents_3d": [],
   "contents_7d": [],
   "kpis": {
-    "activeUsers": 609,
-    "sessions": 647,
-    "eventCount": 2699,
-    "engagedSessions": 80,
+    "activeUsers": 604,
+    "sessions": 637,
+    "eventCount": 2656,
+    "engagedSessions": 78,
     "socialClicks": 3,
     "cta": 0,
     "conversionRate": 0.0
   },
   "kpis_3d": {
-    "activeUsers": 53,
-    "sessions": 54,
-    "eventCount": 225,
-    "engagedSessions": 8,
+    "activeUsers": 46,
+    "sessions": 47,
+    "eventCount": 185,
+    "engagedSessions": 1,
     "socialClicks": 0,
     "cta": 0,
     "conversionRate": 0.0
   },
   "kpis_7d": {
-    "activeUsers": 127,
-    "sessions": 131,
-    "eventCount": 517,
+    "activeUsers": 125,
+    "sessions": 127,
+    "eventCount": 507,
     "engagedSessions": 14,
     "socialClicks": 0,
     "cta": 0,
     "conversionRate": 0.0
   },
   "kpis_prev7d": {
-    "activeUsers": 147,
-    "sessions": 157,
-    "eventCount": 599,
-    "engagedSessions": 16,
+    "activeUsers": 151,
+    "sessions": 161,
+    "eventCount": 615,
+    "engagedSessions": 14,
     "socialClicks": 1,
     "cta": 0,
     "conversionRate": 0.0
   },
   "kpis_28d": {
-    "activeUsers": 586,
-    "sessions": 619,
-    "eventCount": 2590,
-    "engagedSessions": 78,
+    "activeUsers": 563,
+    "sessions": 591,
+    "eventCount": 2361,
+    "engagedSessions": 70,
     "socialClicks": 3,
     "cta": 0,
     "conversionRate": 0.0
@@ -263,7 +263,7 @@
   "accounts_3d": [
     {
       "name": "(direct)",
-      "s": 22,
+      "s": 18,
       "cta": 0
     },
     {
@@ -275,7 +275,7 @@
   "accounts_7d": [
     {
       "name": "(direct)",
-      "s": 60,
+      "s": 54,
       "cta": 0
     },
     {
@@ -285,19 +285,24 @@
     },
     {
       "name": "google",
-      "s": 3,
+      "s": 1,
       "cta": 0
     }
   ],
   "accounts_prev7d": [
     {
       "name": "(direct)",
-      "s": 74,
+      "s": 78,
+      "cta": 0
+    },
+    {
+      "name": "google",
+      "s": 3,
       "cta": 0
     },
     {
       "name": "fifa_worldcups",
-      "s": 3,
+      "s": 2,
       "cta": 0
     },
     {
@@ -309,22 +314,17 @@
       "name": "crab",
       "s": 1,
       "cta": 0
-    },
-    {
-      "name": "google",
-      "s": 1,
-      "cta": 0
     }
   ],
   "accounts_28d": [
     {
       "name": "(direct)",
-      "s": 275,
+      "s": 262,
       "cta": 0
     },
     {
       "name": "fifa_worldcups",
-      "s": 14,
+      "s": 12,
       "cta": 0
     },
     {
@@ -333,26 +333,26 @@
       "cta": 0
     },
     {
-      "name": "ys89_games",
+      "name": "ys89_games/",
       "s": 6,
       "cta": 0
     },
     {
-      "name": "ys89_games/",
-      "s": 6,
+      "name": "ys89_games",
+      "s": 5,
       "cta": 0
     }
   ],
   "ranges": {
-    "3d": "2026-12-06~2026-12-08",
-    "7d": "2026-12-02~2026-12-08",
-    "prev7d": "2026-11-25~2026-12-01",
-    "28d": "2026-11-11~2026-12-08"
+    "3d": "2026-12-07~2026-12-09",
+    "7d": "2026-12-03~2026-12-09",
+    "prev7d": "2026-11-26~2026-12-02",
+    "28d": "2026-11-12~2026-12-09"
   },
   "kpis_week": {
-    "activeUsers": 14,
-    "sessions": 15,
-    "eventCount": 69,
+    "activeUsers": 32,
+    "sessions": 33,
+    "eventCount": 131,
     "engagedSessions": 1,
     "socialClicks": 0,
     "cta": 0,
@@ -368,7 +368,7 @@
     "conversionRate": 0.0
   },
   "week_ranges": {
-    "week": "2026-12-07~2026-12-07",
+    "week": "2026-12-07~2026-12-08",
     "prevweek": "2026-11-30~2026-12-06"
   },
   "line": {
@@ -471,25 +471,14 @@
         "host": "lott168.com",
         "channel": "yuki",
         "placement": "bio"
-      },
-      {
-        "content": "zhaohan_bio",
-        "source": "zhaohan",
-        "medium": "line_addfriend",
-        "sessions": 1,
-        "users": 1,
-        "station": "彩票站",
-        "host": "lott168.com",
-        "channel": "zhaohan",
-        "placement": "bio"
       }
     ],
     "圖文選單": [],
     "_說明": "加好友＝還沒加的陌生流量（經 picks168.com/line/ 轉址頁）；圖文選單＝已經是好友的人在 LINE 內點擊。兩者不可合計。",
-    "_期間": "2026-11-10~2026-12-08"
+    "_期間": "2026-11-11~2026-12-09"
   },
   "accounts_all": {
-    "_期間": "2026-11-10~2026-12-08",
+    "_期間": "2026-11-11~2026-12-09",
     "_說明": "每支帳號在所有站的進站合計。同一支會同時帶去多個站，各資源分開看會低估。CTA 用『有 CTA 事件的工作階段數』，轉換率＝CTA階段/進站，必 ≤100%。",
     "帳號": [
       {
@@ -577,18 +566,6 @@
         "name": "Yuki"
       },
       {
-        "source": "zhaohan",
-        "sessions": 1,
-        "users": 1,
-        "cta": 0,
-        "by_station": {
-          "彩票站": 1
-        },
-        "is_account": true,
-        "cta_rate": 0.0,
-        "name": "昭涵"
-      },
-      {
         "source": "crab",
         "sessions": 1,
         "users": 1,
@@ -621,10 +598,10 @@
         "cta": 0,
         "by_station": {
           "體育預測站": 29,
-          "電子站": 45,
-          "百家站": 16,
-          "彩票站": 116,
-          "ys89站群": 286
+          "電子站": 44,
+          "百家站": 19,
+          "彩票站": 120,
+          "ys89站群": 280
         },
         "is_account": false,
         "cta_rate": 0.0,
@@ -632,13 +609,13 @@
       },
       {
         "source": "google",
-        "sessions": 41,
-        "users": 31,
+        "sessions": 38,
+        "users": 30,
         "cta": 0,
         "by_station": {
-          "電子站": 17,
+          "電子站": 16,
           "百家站": 4,
-          "彩票站": 16,
+          "彩票站": 14,
           "ys89站群": 4
         },
         "is_account": false,
@@ -647,13 +624,13 @@
       },
       {
         "source": "bing",
-        "sessions": 26,
+        "sessions": 23,
         "users": 11,
         "cta": 0,
         "by_station": {
-          "電子站": 8,
+          "電子站": 7,
           "百家站": 1,
-          "彩票站": 11,
+          "彩票站": 9,
           "ys89站群": 6
         },
         "is_account": false,
@@ -662,11 +639,11 @@
       },
       {
         "source": "fifa_worldcups",
-        "sessions": 17,
-        "users": 17,
+        "sessions": 14,
+        "users": 14,
         "cta": 0,
         "by_station": {
-          "ys89站群": 17
+          "ys89站群": 14
         },
         "is_account": false,
         "cta_rate": 0.0,
@@ -862,7 +839,7 @@
     "加好友管道": [],
     "圖文選單": [],
     "_說明": "加好友＝還沒加的陌生流量（經 picks168.com/line/ 轉址頁）；圖文選單＝已經是好友的人在 LINE 內點擊。兩者不可合計。",
-    "_期間": "2026-12-07~2026-12-07"
+    "_期間": "2026-12-07~2026-12-08"
   },
   "line_prevweek": {
     "加好友管道": [],
@@ -871,20 +848,21 @@
     "_期間": "2026-11-30~2026-12-06"
   },
   "accounts_all_week": {
-    "_期間": "2026-12-07~2026-12-07",
+    "_期間": "2026-12-07~2026-12-08",
     "_說明": "每支帳號在所有站的進站合計。同一支會同時帶去多個站，各資源分開看會低估。CTA 用『有 CTA 事件的工作階段數』，轉換率＝CTA階段/進站，必 ≤100%。",
     "帳號": [],
     "其他來源": [
       {
         "source": "(direct)",
-        "sessions": 14,
-        "users": 14,
+        "sessions": 32,
+        "users": 32,
         "cta": 0,
         "by_station": {
           "體育預測站": 1,
-          "電子站": 1,
-          "彩票站": 5,
-          "ys89站群": 7
+          "電子站": 6,
+          "百家站": 3,
+          "彩票站": 9,
+          "ys89站群": 13
         },
         "is_account": false,
         "cta_rate": 0.0,
@@ -1078,9 +1056,9 @@
       "events": 39
     },
     "kpis_prev7d": {
-      "users": 14,
-      "sessions": 14,
-      "events": 53
+      "users": 13,
+      "sessions": 13,
+      "events": 50
     },
     "sources_28d": [
       {
@@ -1283,5 +1261,5 @@
     ],
     "contents_7d": []
   },
-  "lastUpdated": "2026-12-08T11:42:12.148008"
+  "lastUpdated": "2026-12-09T12:24:02.886128"
 }
