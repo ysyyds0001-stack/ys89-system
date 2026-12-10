@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T12:24:05Z",
+  "lastUpdated": "2026-12-10T15:07:27Z",
   "posts": [
     {
       "date": "2026-11-04",
@@ -4365,141 +4365,6 @@
       "linkClicks": null,
       "registrations": null,
       "note": null
-    },
-    {
-      "date": "2026-09-10",
-      "persona": "mien",
-      "personaName": "米恩",
-      "platform": "threads",
-      "postUrl": "https://www.threads.com/share/_e0cM35aY/",
-      "landingUrl": null,
-      "utmContent": "mien-0910-1",
-      "impressions": 19,
-      "likes": 0,
-      "comments": 0,
-      "linkClicks": null,
-      "registrations": null,
-      "note": "回覆型貼文，互動數屬母文，僅採計本則瀏覽"
-    },
-    {
-      "date": "2026-09-10",
-      "persona": "huiqi566",
-      "personaName": "慧琪",
-      "platform": "threads",
-      "postUrl": "https://www.threads.com/share/QaAeMr62m/",
-      "landingUrl": null,
-      "utmContent": "huiqi566-0910-1",
-      "impressions": 0,
-      "likes": 0,
-      "comments": 0,
-      "linkClicks": null,
-      "registrations": null,
-      "note": null
-    },
-    {
-      "date": "2026-09-10",
-      "persona": "jiang",
-      "personaName": "獎獎獎江",
-      "platform": "threads",
-      "postUrl": "https://www.threads.com/share/QBJGXUDUI/",
-      "landingUrl": null,
-      "utmContent": "jiang-0910-1",
-      "impressions": 25,
-      "likes": 0,
-      "comments": 0,
-      "linkClicks": null,
-      "registrations": null,
-      "note": null
-    },
-    {
-      "date": "2026-09-10",
-      "persona": "mien",
-      "personaName": "米恩",
-      "platform": "threads",
-      "postUrl": "https://www.threads.com/share/IIYHcKjhs/",
-      "landingUrl": null,
-      "utmContent": "mien-0910-2",
-      "impressions": 119,
-      "likes": 0,
-      "comments": 0,
-      "linkClicks": null,
-      "registrations": null,
-      "note": null
-    },
-    {
-      "date": "2026-09-10",
-      "persona": "yuchiazhi",
-      "personaName": "魚池阿智",
-      "platform": "threads",
-      "postUrl": "https://www.threads.com/share/FtbUS40Nr/",
-      "landingUrl": null,
-      "utmContent": "yuchiazhi-0910-1",
-      "impressions": 6,
-      "likes": 0,
-      "comments": 0,
-      "linkClicks": null,
-      "registrations": null,
-      "note": null
-    },
-    {
-      "date": "2026-09-10",
-      "persona": "yuki",
-      "personaName": "Yuki",
-      "platform": "threads",
-      "postUrl": "https://www.threads.com/share/Fo9wipM_q/",
-      "landingUrl": null,
-      "utmContent": "yuki-0910-1",
-      "impressions": 7,
-      "likes": 0,
-      "comments": 0,
-      "linkClicks": null,
-      "registrations": null,
-      "note": null
-    },
-    {
-      "date": "2026-09-10",
-      "persona": "lottnum",
-      "personaName": "獎號通",
-      "platform": "threads",
-      "postUrl": "https://www.threads.com/share/FEM6GTnim/",
-      "landingUrl": null,
-      "utmContent": "lottnum-0910-1",
-      "impressions": 1,
-      "likes": 0,
-      "comments": 0,
-      "linkClicks": null,
-      "registrations": null,
-      "note": null
-    },
-    {
-      "date": "2026-09-10",
-      "persona": "zhaohan",
-      "personaName": "昭涵",
-      "platform": "threads",
-      "postUrl": "https://www.threads.com/share/Ex5jHMOU7/",
-      "landingUrl": null,
-      "utmContent": "zhaohan-0910-1",
-      "impressions": 0,
-      "likes": 0,
-      "comments": 0,
-      "linkClicks": null,
-      "registrations": null,
-      "note": null
-    },
-    {
-      "date": "2026-09-10",
-      "persona": "zhansen",
-      "personaName": "戰術阿森",
-      "platform": "threads",
-      "postUrl": "https://www.threads.com/share/DmD8cGIyv/",
-      "landingUrl": "https://tsaishen888.com/line/?utm_source=zhansen&utm_medium=th_post&utm_campaign=wc2026&utm_content=zhansen-0910-1",
-      "utmContent": "zhansen-0910-1",
-      "impressions": 4,
-      "likes": 0,
-      "comments": 1,
-      "linkClicks": null,
-      "registrations": null,
-      "note": "UTM產生器建立"
     }
   ],
   "daily": [
@@ -4686,12 +4551,6 @@
     {
       "date": "2026-09-11",
       "totalImpressions": 566,
-      "totalLinkClicks": null,
-      "totalRegistrations": null
-    },
-    {
-      "date": "2026-09-10",
-      "totalImpressions": 181,
       "totalLinkClicks": null,
       "totalRegistrations": null
     }
