@@ -3,7 +3,7 @@
     {
       "name": "(direct)",
       "medium": "(none)",
-      "sessions": 225,
+      "sessions": 224,
       "cls": "direct",
       "tag": "直接/未知",
       "tcls": "t-direct"
@@ -27,7 +27,7 @@
     {
       "name": "fifa_worldcups",
       "medium": "referral",
-      "sessions": 3,
+      "sessions": 2,
       "cls": "other",
       "tag": "其他",
       "tcls": "t-direct"
@@ -68,7 +68,7 @@
   "accounts": [
     {
       "name": "(direct)",
-      "s": 225,
+      "s": 224,
       "cta": 0,
       "warn": false
     },
@@ -86,7 +86,7 @@
     },
     {
       "name": "fifa_worldcups",
-      "s": 3,
+      "s": 2,
       "cta": 0,
       "warn": false
     },
@@ -122,7 +122,7 @@
     },
     {
       "t": "2026 世界盃觀賽入口｜104場完整賽程・台灣時間・開賽提醒",
-      "v": 40
+      "v": 41
     },
     {
       "t": "深夜球場 MIDNIGHT ARENA｜足球・NBA・MLB 賽事情報與投注教學",
@@ -130,11 +130,11 @@
     },
     {
       "t": "德州撲克怎麼玩？從零開始的完整入門教學｜撲克入門",
-      "v": 18
+      "v": 17
     },
     {
       "t": "娛樂城體驗金與優惠條款攻略｜把流水條件算給你看",
-      "v": 14
+      "v": 12
     },
     {
       "t": "免責聲明｜計算結果僅供參考、規則以官方公告為準 - 運彩算法",
@@ -148,7 +148,7 @@
   "contents": [
     {
       "content": "footer_network",
-      "sessions": 3,
+      "sessions": 2,
       "cta": 0
     },
     {
@@ -160,54 +160,54 @@
   "contents_3d": [],
   "contents_7d": [],
   "kpis": {
-    "activeUsers": 656,
-    "sessions": 684,
-    "eventCount": 2775,
-    "engagedSessions": 78,
+    "activeUsers": 667,
+    "sessions": 694,
+    "eventCount": 2824,
+    "engagedSessions": 83,
     "socialClicks": 1,
     "cta": 2,
     "conversionRate": 0.29
   },
   "kpis_3d": {
-    "activeUsers": 84,
-    "sessions": 86,
-    "eventCount": 360,
-    "engagedSessions": 4,
+    "activeUsers": 80,
+    "sessions": 84,
+    "eventCount": 332,
+    "engagedSessions": 9,
     "socialClicks": 0,
     "cta": 0,
     "conversionRate": 0.0
   },
   "kpis_7d": {
     "activeUsers": 196,
-    "sessions": 199,
-    "eventCount": 853,
-    "engagedSessions": 21,
+    "sessions": 200,
+    "eventCount": 860,
+    "engagedSessions": 26,
     "socialClicks": 0,
     "cta": 0,
     "conversionRate": 0.0
   },
   "kpis_prev7d": {
-    "activeUsers": 171,
-    "sessions": 176,
-    "eventCount": 729,
-    "engagedSessions": 26,
+    "activeUsers": 163,
+    "sessions": 169,
+    "eventCount": 706,
+    "engagedSessions": 25,
     "socialClicks": 0,
-    "cta": 2,
-    "conversionRate": 1.14
+    "cta": 1,
+    "conversionRate": 0.59
   },
   "kpis_28d": {
-    "activeUsers": 641,
-    "sessions": 666,
-    "eventCount": 2715,
-    "engagedSessions": 76,
+    "activeUsers": 654,
+    "sessions": 681,
+    "eventCount": 2777,
+    "engagedSessions": 83,
     "socialClicks": 1,
     "cta": 2,
-    "conversionRate": 0.3
+    "conversionRate": 0.29
   },
   "accounts_3d": [
     {
       "name": "(direct)",
-      "s": 17,
+      "s": 15,
       "cta": 0
     },
     {
@@ -224,7 +224,7 @@
   "accounts_7d": [
     {
       "name": "(direct)",
-      "s": 44,
+      "s": 42,
       "cta": 0
     },
     {
@@ -241,7 +241,7 @@
   "accounts_prev7d": [
     {
       "name": "(direct)",
-      "s": 41,
+      "s": 39,
       "cta": 0
     },
     {
@@ -263,7 +263,7 @@
   "accounts_28d": [
     {
       "name": "(direct)",
-      "s": 218,
+      "s": 219,
       "cta": 0
     },
     {
@@ -277,27 +277,27 @@
       "cta": 0
     },
     {
-      "name": "fifa_worldcups",
+      "name": "scriblihelp.com",
       "s": 2,
       "cta": 0
     },
     {
-      "name": "scriblihelp.com",
-      "s": 2,
+      "name": "bing",
+      "s": 1,
       "cta": 0
     }
   ],
   "ranges": {
-    "3d": "2026-12-21~2026-12-23",
-    "7d": "2026-12-17~2026-12-23",
-    "prev7d": "2026-12-10~2026-12-16",
-    "28d": "2026-11-26~2026-12-23"
+    "3d": "2026-12-22~2026-12-24",
+    "7d": "2026-12-18~2026-12-24",
+    "prev7d": "2026-12-11~2026-12-17",
+    "28d": "2026-11-27~2026-12-24"
   },
   "kpis_week": {
-    "activeUsers": 67,
-    "sessions": 69,
-    "eventCount": 303,
-    "engagedSessions": 4,
+    "activeUsers": 102,
+    "sessions": 106,
+    "eventCount": 432,
+    "engagedSessions": 7,
     "socialClicks": 0,
     "cta": 0,
     "conversionRate": 0.0
@@ -312,17 +312,17 @@
     "conversionRate": 0.0
   },
   "week_ranges": {
-    "week": "2026-12-21~2026-12-22",
+    "week": "2026-12-21~2026-12-23",
     "prevweek": "2026-12-14~2026-12-20"
   },
   "line": {
     "加好友管道": [],
     "圖文選單": [],
     "_說明": "加好友＝還沒加的陌生流量（經 picks168.com/line/ 轉址頁）；圖文選單＝已經是好友的人在 LINE 內點擊。兩者不可合計。",
-    "_期間": "2026-11-25~2026-12-23"
+    "_期間": "2026-11-26~2026-12-24"
   },
   "accounts_all": {
-    "_期間": "2026-11-25~2026-12-23",
+    "_期間": "2026-11-26~2026-12-24",
     "_說明": "每支帳號在所有站的進站合計。同一支會同時帶去多個站，各資源分開看會低估。CTA 用『有 CTA 事件的工作階段數』，轉換率＝CTA階段/進站，必 ≤100%。",
     "帳號": [
       {
@@ -341,15 +341,15 @@
     "其他來源": [
       {
         "source": "(direct)",
-        "sessions": 559,
-        "users": 554,
+        "sessions": 567,
+        "users": 562,
         "cta": 1,
         "by_station": {
-          "體育預測站": 117,
+          "體育預測站": 118,
           "電子站": 39,
-          "百家站": 48,
-          "彩票站": 130,
-          "ys89站群": 225
+          "百家站": 47,
+          "彩票站": 139,
+          "ys89站群": 224
         },
         "is_account": false,
         "cta_rate": 0.2,
@@ -357,14 +357,14 @@
       },
       {
         "source": "google",
-        "sessions": 48,
-        "users": 37,
+        "sessions": 51,
+        "users": 39,
         "cta": 0,
         "by_station": {
           "體育預測站": 2,
-          "電子站": 23,
+          "電子站": 27,
           "百家站": 9,
-          "彩票站": 7,
+          "彩票站": 6,
           "ys89站群": 7
         },
         "is_account": false,
@@ -373,28 +373,28 @@
       },
       {
         "source": "dgcasnio.com",
-        "sessions": 34,
-        "users": 34,
+        "sessions": 33,
+        "users": 33,
         "cta": 0,
         "by_station": {
-          "百家站": 34
+          "百家站": 33
         },
         "is_account": false,
         "cta_rate": 0.0,
         "name": "dgcasnio.com"
       },
       {
-        "source": "tw.search.yahoo.com",
+        "source": "m.sogou.com",
         "sessions": 7,
-        "users": 1,
-        "cta": 1,
+        "users": 7,
+        "cta": 0,
         "by_station": {
-          "電子站": 6,
-          "彩票站": 1
+          "百家站": 6,
+          "ys89站群": 1
         },
         "is_account": false,
-        "cta_rate": 14.3,
-        "name": "tw.search.yahoo.com"
+        "cta_rate": 0.0,
+        "name": "m.sogou.com"
       },
       {
         "source": "(not set)",
@@ -436,17 +436,17 @@
         "name": "bing"
       },
       {
-        "source": "m.sogou.com",
+        "source": "tw.search.yahoo.com",
         "sessions": 5,
-        "users": 5,
-        "cta": 0,
+        "users": 1,
+        "cta": 1,
         "by_station": {
-          "百家站": 4,
-          "ys89站群": 1
+          "電子站": 4,
+          "彩票站": 1
         },
         "is_account": false,
-        "cta_rate": 0.0,
-        "name": "m.sogou.com"
+        "cta_rate": 20.0,
+        "name": "tw.search.yahoo.com"
       },
       {
         "source": "scriblihelp.com",
@@ -461,18 +461,6 @@
         "is_account": false,
         "cta_rate": 0.0,
         "name": "scriblihelp.com"
-      },
-      {
-        "source": "fifa_worldcups",
-        "sessions": 3,
-        "users": 3,
-        "cta": 0,
-        "by_station": {
-          "ys89站群": 3
-        },
-        "is_account": false,
-        "cta_rate": 0.0,
-        "name": "fifa_worldcups"
       },
       {
         "source": "hk.search.yahoo.com",
@@ -498,6 +486,18 @@
         "is_account": false,
         "cta_rate": 0.0,
         "name": "accounts.google.com"
+      },
+      {
+        "source": "fifa_worldcups",
+        "sessions": 2,
+        "users": 2,
+        "cta": 0,
+        "by_station": {
+          "ys89站群": 2
+        },
+        "is_account": false,
+        "cta_rate": 0.0,
+        "name": "fifa_worldcups"
       },
       {
         "source": "telegram",
@@ -541,7 +541,7 @@
     "加好友管道": [],
     "圖文選單": [],
     "_說明": "加好友＝還沒加的陌生流量（經 picks168.com/line/ 轉址頁）；圖文選單＝已經是好友的人在 LINE 內點擊。兩者不可合計。",
-    "_期間": "2026-12-21~2026-12-22"
+    "_期間": "2026-12-21~2026-12-23"
   },
   "line_prevweek": {
     "加好友管道": [],
@@ -550,21 +550,21 @@
     "_期間": "2026-12-14~2026-12-20"
   },
   "accounts_all_week": {
-    "_期間": "2026-12-21~2026-12-22",
+    "_期間": "2026-12-21~2026-12-23",
     "_說明": "每支帳號在所有站的進站合計。同一支會同時帶去多個站，各資源分開看會低估。CTA 用『有 CTA 事件的工作階段數』，轉換率＝CTA階段/進站，必 ≤100%。",
     "帳號": [],
     "其他來源": [
       {
         "source": "(direct)",
-        "sessions": 61,
-        "users": 61,
+        "sessions": 91,
+        "users": 91,
         "cta": 0,
         "by_station": {
-          "體育預測站": 37,
+          "體育預測站": 43,
           "電子站": 3,
-          "百家站": 3,
-          "彩票站": 6,
-          "ys89站群": 12
+          "百家站": 5,
+          "彩票站": 18,
+          "ys89站群": 22
         },
         "is_account": false,
         "cta_rate": 0.0,
@@ -572,13 +572,13 @@
       },
       {
         "source": "google",
-        "sessions": 7,
-        "users": 5,
+        "sessions": 11,
+        "users": 7,
         "cta": 0,
         "by_station": {
           "體育預測站": 1,
-          "電子站": 4,
-          "百家站": 1,
+          "電子站": 7,
+          "百家站": 2,
           "ys89站群": 1
         },
         "is_account": false,
@@ -587,6 +587,18 @@
       },
       {
         "source": "m.sogou.com",
+        "sessions": 2,
+        "users": 2,
+        "cta": 0,
+        "by_station": {
+          "百家站": 2
+        },
+        "is_account": false,
+        "cta_rate": 0.0,
+        "name": "m.sogou.com"
+      },
+      {
+        "source": "dgcasnio.com",
         "sessions": 1,
         "users": 1,
         "cta": 0,
@@ -595,7 +607,19 @@
         },
         "is_account": false,
         "cta_rate": 0.0,
-        "name": "m.sogou.com"
+        "name": "dgcasnio.com"
+      },
+      {
+        "source": "(not set)",
+        "sessions": 1,
+        "users": 1,
+        "cta": 0,
+        "by_station": {
+          "ys89站群": 1
+        },
+        "is_account": false,
+        "cta_rate": 0.0,
+        "name": "(not set)"
       }
     ]
   },
@@ -724,26 +748,26 @@
   },
   "picks168": {
     "kpis_28d": {
-      "users": 123,
-      "sessions": 124,
-      "events": 568
+      "users": 124,
+      "sessions": 125,
+      "events": 572
     },
     "kpis_7d": {
-      "users": 89,
-      "sessions": 89,
-      "events": 415
+      "users": 83,
+      "sessions": 83,
+      "events": 393
     },
     "kpis_prev7d": {
-      "users": 15,
-      "sessions": 15,
-      "events": 61
+      "users": 22,
+      "sessions": 22,
+      "events": 85
     },
     "sources_28d": [
       {
         "source": "(direct)",
         "medium": "(none)",
-        "sessions": 117,
-        "users": 117
+        "sessions": 118,
+        "users": 118
       },
       {
         "source": "google",
@@ -786,8 +810,8 @@
       {
         "source": "(direct)",
         "medium": "(none)",
-        "sessions": 86,
-        "users": 86
+        "sessions": 80,
+        "users": 80
       },
       {
         "source": "google",
@@ -805,19 +829,19 @@
     "events_28d": [
       {
         "name": "page_view",
-        "count": 150
+        "count": 151
       },
       {
         "name": "session_start",
-        "count": 123
+        "count": 124
       },
       {
         "name": "first_visit",
-        "count": 122
+        "count": 123
       },
       {
         "name": "scroll",
-        "count": 93
+        "count": 94
       },
       {
         "name": "user_engagement",
@@ -827,23 +851,23 @@
     "events_7d": [
       {
         "name": "page_view",
-        "count": 105
+        "count": 99
       },
       {
         "name": "first_visit",
-        "count": 89
+        "count": 83
       },
       {
         "name": "session_start",
-        "count": 89
+        "count": 83
       },
       {
         "name": "scroll",
-        "count": 68
+        "count": 67
       },
       {
         "name": "user_engagement",
-        "count": 64
+        "count": 61
       }
     ],
     "conversions_by_source_28d": {
@@ -869,5 +893,5 @@
       }
     ]
   },
-  "lastUpdated": "2026-12-23T06:55:58.153567"
+  "lastUpdated": "2026-12-24T07:06:29.012964"
 }
